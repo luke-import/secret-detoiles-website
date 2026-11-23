@@ -133,7 +133,7 @@ points:
     adresse: 120 bis rue Manès
     codePostal: "97438"
     ville: Sainte-Marie
-    telephone: 02 62 53 81 70
+    telephone: 0262 28 31 78
     position: '{"type":"Point","coordinates":[55.56774,-20.90938]}'
   - territoire: reunion
     nom: Pharmacie de l'Océan Indien
