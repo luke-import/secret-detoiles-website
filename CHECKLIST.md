@@ -213,7 +213,7 @@ Objectif : permettre à Grégory de modifier tous les textes et images du site d
 
 - [x] Page Où nous trouver (`/ou-nous-trouver`) — sélecteur 3 territoires (La Réunion, Guadeloupe, Martinique ; Guyane retirée le 02/11/2026) + liste + carte Leaflet/OSM + géoloc IP
   - Textes éditables dans Decap (`src/content/pages/ou-nous-trouver.yaml`), points de vente éditables dans Decap (`src/content/points-de-vente.yaml`, position via le widget « map »). Territoires (couleurs, centrage) dans `src/data/territoires.ts`.
-  - Liste client intégrée : 19 pharmacies à La Réunion ; Guadeloupe, Martinique en « Bientôt disponible » (Guyane retirée le 02/11/2026). Liens tel: au format international (indicatif par territoire).
+  - Liste client intégrée : 24 pharmacies à La Réunion ; 8 pharmacies en Guadeloupe (pré-commandes, ajoutées le 01/12/2026) ; Martinique en « Bientôt disponible » (Guyane retirée le 02/11/2026). Liens tel: au format international (indicatif par territoire).
   - Fond de carte : Protomaps auto-hébergé en tuiles statiques (`public/cartes/20261027/<territoire>/{z}/{x}/{y}.pbf`, build Protomaps du 27/10/2026, générées par `pnpm cartes:tuiles`), recoloré aux tokens du site, aucun appel externe. Pas de `.pmtiles` : Cloudflare Pages ne gère pas les requêtes Range. Mise à jour annuelle : CLAUDE.md §12. (Historique : CARTO Positron essayé puis retiré, puis OSM en gris.)
   - Géoloc : `functions/api/geo.ts` (Cloudflare Pages Function) ; `?territoire=` prioritaire, `?geo=RE|GP|MQ|FR` pour simuler (GF → sélecteur depuis le retrait de la Guyane).
   - Header : lien ajouté + état actif (pilule bleu nuit) sur tous les liens ; footer : lien ajouté ; contact : section « où nous trouver » → bouton vers la page.

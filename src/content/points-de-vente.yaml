@@ -185,3 +185,67 @@ points:
     codePostal: "97450"
     ville: Saint-Louis
     telephone: "0262262204"
+  - territoire: guadeloupe
+    nom: "Pharmacie de la Jaille"
+    type: pharmacie
+    adresse: "La Jaille"
+    codePostal: "97122"
+    ville: "Baie-Mahault"
+    telephone: "05 90 26 49 49"
+    position: '{"type":"Point","coordinates":[-61.5805,16.25344]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Le Marquisat"
+    type: pharmacie
+    adresse: "Angle rue François Fresneau et boulevard Marquisat, Houelbourg"
+    codePostal: "97122"
+    ville: "Baie-Mahault"
+    telephone: "05 90 26 74 36"
+    position: '{"type":"Point","coordinates":[-61.56055,16.24328]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Modmesaib"
+    type: pharmacie
+    adresse: "76 avenue Paul Lacavé"
+    codePostal: "97130"
+    ville: "Capesterre-Belle-Eau"
+    telephone: "05 90 86 32 15"
+    position: '{"type":"Point","coordinates":[-61.56292,16.04503]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Miquel"
+    type: pharmacie
+    adresse: "30 boulevard Patrick Saint-Éloi"
+    codePostal: "97139"
+    ville: "Les Abymes"
+    telephone: "05 90 82 04 17"
+    position: '{"type":"Point","coordinates":[-61.53272,16.24774]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Bordi"
+    type: pharmacie
+    adresse: "27 rue Bragelogne"
+    codePostal: "97111"
+    ville: "Morne-à-l'Eau"
+    telephone: "05 90 24 73 88"
+    position: '{"type":"Point","coordinates":[-61.45941,16.33167]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Santé Plus"
+    type: pharmacie
+    adresse: "26 rue Lucie Julia"
+    codePostal: "97111"
+    ville: "Morne-à-l'Eau"
+    telephone: "05 90 24 75 24"
+    position: '{"type":"Point","coordinates":[-61.45631,16.33124]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Rose Cayenne"
+    type: pharmacie
+    adresse: "3 rue Hégésippe Légitimus"
+    codePostal: "97131"
+    ville: "Petit-Canal"
+    telephone: "05 90 22 62 20"
+    position: '{"type":"Point","coordinates":[-61.48859,16.37765]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie du Front de Mer"
+    type: pharmacie
+    adresse: "24 rue Sadi Carnot"
+    codePostal: "97110"
+    ville: "Pointe-à-Pitre"
+    telephone: "06 90 64 23 19"
+    position: '{"type":"Point","coordinates":[-61.5364,16.23795]}'
