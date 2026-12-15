@@ -249,3 +249,35 @@ points:
     ville: "Pointe-à-Pitre"
     telephone: "06 90 64 23 19"
     position: '{"type":"Point","coordinates":[-61.5364,16.23795]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie de Losteau"
+    type: pharmacie
+    adresse: "ZAC de Losteau Pigeon"
+    codePostal: "97125"
+    ville: "Bouillante"
+    telephone: "05 90 99 08 44"
+    position: '{"type":"Point","coordinates":[-61.77514,16.16115]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie du Capitole"
+    type: pharmacie
+    adresse: "Angle rue Bragelogne et rue du Débarcadère"
+    codePostal: "97111"
+    ville: "Morne-à-l'Eau"
+    telephone: "05 90 24 68 27"
+    position: '{"type":"Point","coordinates":[-61.45807,16.33151]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Oasis"
+    type: pharmacie
+    adresse: "Rue Hincelin"
+    codePostal: "97110"
+    ville: "Pointe-à-Pitre"
+    telephone: "05 90 82 05 36"
+    position: '{"type":"Point","coordinates":[-61.53356,16.24381]}'
+  - territoire: guadeloupe
+    nom: "Pharmacie Placide"
+    type: pharmacie
+    adresse: "Rue Lurel Victorin"
+    codePostal: "97119"
+    ville: "Vieux-Habitants"
+    telephone: "05 90 98 46 52"
+    position: '{"type":"Point","coordinates":[-61.76385,16.0595]}'
